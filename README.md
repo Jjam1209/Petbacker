@@ -1,6 +1,6 @@
 # PetBacker Flutter Developer Technical Assessment
 
-## Developer: [Your Name]
+## Developer: Mohamad Ikhzam
 
 ---
 
